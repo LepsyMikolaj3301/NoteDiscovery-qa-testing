@@ -1,0 +1,991 @@
+{
+ "1 home": {
+  "ver": "4.14.1",
+  "passes": 31,
+  "inc": [],
+  "v": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 8,
+    "nodes": [
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".focus\\:outline-none.gap-1.text-white",
+      "<button @click=\"dropdownTargetFolder...\" class=\"px-2 py-1 text-xs fo...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\">",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"getSortIcon()\"]",
+      "<span x-text=\"getSortIcon()\">A↓</span>",
+      "Element has insufficient color contrast of 2.33 (foreground color: #4f5a80, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Element has insufficient color contrast of 2.64 (foreground color: #55628c, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"t('sidebar.new_button')\"]",
+      "<span x-text=\"t('sidebar.new_button')\">+ New</span>",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"formatDate(note.modified)\"]",
+      "<span x-text=\"formatDate(note.modified)\">Dec 3, 2026</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".sm\\:inline",
+      "<span class=\"hidden sm:inline\" x-text=\"formatSize(note.size)\">582 B</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ]
+    ]
+   },
+   {
+    "id": "heading-order",
+    "impact": "moderate",
+    "help": "Heading levels should only increase by one",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "h3",
+      "<h3 class=\"font-semibold text-sm sm:text-base mb-1 sm:mb-2\" style=\"color:var(--text-primary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap\" x-text=\"note.name\">Biologia - kolokwium</h3>",
+      "Heading order invalid"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "help": "Document should have one main landmark",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "html",
+      "<html lang=\"en\" data-theme=\"dracula\">",
+      "Document does not have a main landmark"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 12,
+    "nodes": [
+     [
+      ".icon-rail-logo",
+      "<img src=\"/static/logo.svg\" alt=\"NoteDiscovery\" class=\"icon-rail-logo\" @click=\"goHome()\" :title=\"t('sidebar.go_to_homepage')\" title=\"Go to homepage\">",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".truncate",
+      "<span class=\"truncate\" style=\"display: block; padding-right: 30px;\" title=\"Biologia - kolokwium\">Biologia - kolokwium</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "h1",
+      "<h1 class=\"text-3xl font-bold mb-2\" style=\"color:var(--text-primary)\" x-text=\"appName\">NoteDiscovery</h1>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "p[x-text=\"t('app.tagline')\"]",
+      "<p class=\"text-lg\" style=\"color:var(--text-secondary)\" x-text=\"t('app.tagline')\">Your Self-Hosted Knowledge Base</p>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".hover\\:underline",
+      "<span @click=\"goToHomepageFolder(crumb.path)\" class=\"cursor-pointer hover:underline\" :style=\"crumb.path === selectedHomepageFolder ? 'color: var(--accent-primary); font-weight: 600;' : 'color: var(--t",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".pl-9",
+      "<input x-model=\"homepageNameQuery\" :placeholder=\"t('sidebar.search_pl...\" :aria-label=\"t('sidebar.search_pl...\" class=\"w-full px-3 py-2 pl-...\" style=\"background-color:var...\" placeholder=\"Search note",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".flex-wrap.gap-4.text-sm > .font-semibold",
+      "<span class=\"font-semibold\" style=\"color:var(--text-primary)\"><span x-text=\"homepageVisibleNotes().length\">1</span> <span x-text=\"homepageVisibleNotes().length === 1 ? t('homepage.note_singular') : t(",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "h3",
+      "<h3 class=\"font-semibold text-sm sm:text-base mb-1 sm:mb-2\" style=\"color:var(--text-primary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap\" x-text=\"note.name\">Biologia - kolokwium</h3>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".mt-auto",
+      "<div class=\"flex items-center justify-between text-xs mt-auto pt-1 sm:pt-2\" style=\"color:var(--text-tertiary)\"><span x-text=\"formatDate(note.modified)\">Dec 3, 2026</span> <span class=\"hidden sm:inline",
+      "Some page content is not contained by landmarks"
+     ]
+    ]
+   }
+  ]
+ },
+ "2 note": {
+  "ver": "4.14.1",
+  "passes": 38,
+  "inc": [
+   [
+    "color-contrast",
+    "serious",
+    2
+   ]
+  ],
+  "v": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 10,
+    "nodes": [
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".focus\\:outline-none.gap-1.text-white",
+      "<button @click=\"dropdownTargetFolder...\" class=\"px-2 py-1 text-xs fo...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\">",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"getSortIcon()\"]",
+      "<span x-text=\"getSortIcon()\">A↓</span>",
+      "Element has insufficient color contrast of 2.33 (foreground color: #4f5a80, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Element has insufficient color contrast of 2.64 (foreground color: #55628c, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".md\\:inline",
+      "<span x-show=\"!isSaving &amp;&amp; !lastSaved &amp;&amp; lastEditedText\" class=\"text-xs hidden md:inline\" style=\"color:var(--text-tertiary)\" x-text=\"t('editor.edited', {time: lastEditedText})\">Edited ",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".mobile-hide-split",
+      "<button @click=\"viewMode = 'split'\" class=\"mobile-hide-split px...\" :style=\"viewMode === 'split'...\" @mouseenter=\"if (viewMode !== 'sp...\" @mouseleave=\"if (viewMode !== 'sp...\" x-text=\"t('editor.mode_",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(3)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Element has insufficient color contrast of 3.77 (foreground color: #bd93f9, background color: #494561, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(4)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Element has insufficient color contrast of 3.77 (foreground color: #bd93f9, background color: #494561, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "div[x-show=\"!statsExpanded\"] > .text-xs",
+      "<span class=\"text-xs\" style=\"color:var(--text-tertiary)\">▼ Click for details</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ]
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag21a",
+     "wcag253"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "button[\\@click=\"openSidebarPanel('outline')\"]",
+      "<button class=\"icon-rail-btn relative\" :class=\"{'active': activePanel === 'outline'}\" @click=\"openSidebarPanel('outline')\" :title=\"t('outline.title')\" :aria-label=\"t('outline.title')\" title=\"Outline\" ",
+      "Text inside the element is not included in the accessible name"
+     ]
+    ]
+   },
+   {
+    "id": "label",
+    "impact": "critical",
+    "help": "Form elements must have labels",
+    "tags": [
+     "wcag2a",
+     "wcag412"
+    ],
+    "n": 4,
+    "nodes": [
+     [
+      ".border-none",
+      "<input :value=\"currentNote ? curren...\" @input=\"if (currentNote) cur...\" @blur=\"if (currentNote) ren...\" :readonly=\"!currentNote\" class=\"text-xl font-semibol...\" :style=\"'background-color: v...\" style",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"0\"]",
+      "<input type=\"checkbox\" checked=\"\" data-task-index=\"0\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"1\"]",
+      "<input type=\"checkbox\" data-task-index=\"1\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"2\"]",
+      "<input type=\"checkbox\" data-task-index=\"2\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "help": "Document should have one main landmark",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "html",
+      "<html lang=\"en\" data-theme=\"dracula\">",
+      "Document does not have a main landmark"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 19,
+    "nodes": [
+     [
+      ".icon-rail-logo",
+      "<img src=\"/static/logo.svg\" alt=\"NoteDiscovery\" class=\"icon-rail-logo\" @click=\"goHome()\" :title=\"t('sidebar.go_to_homepage')\" title=\"Go to homepage\">",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[title=\"Biologia - kolokwium\"]",
+      "<span class=\"truncate\" style=\"display: block; padding-right: 30px;\" title=\"Biologia - kolokwium\">Biologia - kolokwium</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".border-none",
+      "<input :value=\"currentNote ? curren...\" @input=\"if (currentNote) cur...\" @blur=\"if (currentNote) ren...\" :readonly=\"!currentNote\" class=\"text-xl font-semibol...\" :style=\"'background-color: v...\" style",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".md\\:inline",
+      "<span x-show=\"!isSaving &amp;&amp; !lastSaved &amp;&amp; lastEditedText\" class=\"text-xs hidden md:inline\" style=\"color:var(--text-tertiary)\" x-text=\"t('editor.edited', {time: lastEditedText})\">Edited ",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "#note-editor",
+      "<textarea id=\"note-editor\" x-model=\"noteContent\" @input=\"autoSave(); updateSy...\" @scroll=\"syncOverlayScroll()\" @keydown.enter=\"handleEditorEnterKey...\" @keydown.tab=\"handleTabKey($event)\" @dblclick=\"",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".opacity-60",
+      "<span class=\"text-xs opacity-60\">⚙️</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(3)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(4)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".ml-auto",
+      "<span class=\"ml-auto text-xs opacity-40\">▼</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".markdown-preview",
+      "<div class=\"p-6 markdown-preview pt-2 readable-width\" :class=\"{ 'pt-2': getHasMetadata() && currentNote, 'readable-width': readableLineLength }\" x-html=\"renderedMarkdown\" @click=\"handlePreviewClick($e",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > .font-medium",
+      "<span class=\"font-medium\">📊</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(2)",
+      "<span x-text=\"noteStats ? noteStats.words.toLocaleString() + ' words' : ''\">98 words</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(3)",
+      "<span>·</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(4)",
+      "<span x-text=\"noteStats ? '~' + noteStats.reading_time_minutes + 'm read' : ''\">~1m read</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(7)",
+      "<span>· <span x-text=\"noteStats.tasks.completed + '/' + noteStats.tasks.total + ' tasks'\">1/3 tasks</span></span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "div[x-show=\"!statsExpanded\"] > .text-xs",
+      "<span class=\"text-xs\" style=\"color:var(--text-tertiary)\">▼ Click for details</span>",
+      "Some page content is not contained by landmarks"
+     ]
+    ]
+   }
+  ]
+ },
+ "3 dialog unshared": {
+  "ver": "4.14.1",
+  "passes": 39,
+  "inc": [
+   [
+    "color-contrast",
+    "serious",
+    2
+   ]
+  ],
+  "v": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 11,
+    "nodes": [
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".focus\\:outline-none.gap-1.text-white",
+      "<button @click=\"dropdownTargetFolder...\" class=\"px-2 py-1 text-xs fo...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\">",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"getSortIcon()\"]",
+      "<span x-text=\"getSortIcon()\">A↓</span>",
+      "Element has insufficient color contrast of 2.33 (foreground color: #4f5a80, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Element has insufficient color contrast of 2.64 (foreground color: #55628c, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".md\\:inline",
+      "<span x-show=\"!isSaving &amp;&amp; !lastSaved &amp;&amp; lastEditedText\" class=\"text-xs hidden md:inline\" style=\"color:var(--text-tertiary)\" x-text=\"t('editor.edited', {time: lastEditedText})\">Edited ",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".mobile-hide-split",
+      "<button @click=\"viewMode = 'split'\" class=\"mobile-hide-split px...\" :style=\"viewMode === 'split'...\" @mouseenter=\"if (viewMode !== 'sp...\" @mouseleave=\"if (viewMode !== 'sp...\" x-text=\"t('editor.mode_",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(3)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Element has insufficient color contrast of 3.77 (foreground color: #bd93f9, background color: #494561, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(4)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Element has insufficient color contrast of 3.77 (foreground color: #bd93f9, background color: #494561, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "div[x-show=\"!statsExpanded\"] > .text-xs",
+      "<span class=\"text-xs\" style=\"color:var(--text-tertiary)\">▼ Click for details</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "button[\\@click=\"createShareLink()\"]",
+      "<button @click=\"createShareLink()\" :disabled=\"!canSubmitShareLink(...\" :class=\"canSubmitShareLink()...\" class=\"w-full px-4 py-2 rou...\" style=\"background-color:var...\" onmouseover=\"this.disabled||(thi",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ]
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag21a",
+     "wcag253"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "button[\\@click=\"openSidebarPanel('outline')\"]",
+      "<button class=\"icon-rail-btn relative\" :class=\"{'active': activePanel === 'outline'}\" @click=\"openSidebarPanel('outline')\" :title=\"t('outline.title')\" :aria-label=\"t('outline.title')\" title=\"Outline\" ",
+      "Text inside the element is not included in the accessible name"
+     ]
+    ]
+   },
+   {
+    "id": "label",
+    "impact": "critical",
+    "help": "Form elements must have labels",
+    "tags": [
+     "wcag2a",
+     "wcag412"
+    ],
+    "n": 4,
+    "nodes": [
+     [
+      ".border-none",
+      "<input :value=\"currentNote ? curren...\" @input=\"if (currentNote) cur...\" @blur=\"if (currentNote) ren...\" :readonly=\"!currentNote\" class=\"text-xl font-semibol...\" :style=\"'background-color: v...\" style",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"0\"]",
+      "<input type=\"checkbox\" checked=\"\" data-task-index=\"0\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"1\"]",
+      "<input type=\"checkbox\" data-task-index=\"1\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"2\"]",
+      "<input type=\"checkbox\" data-task-index=\"2\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 22,
+    "nodes": [
+     [
+      ".icon-rail-logo",
+      "<img src=\"/static/logo.svg\" alt=\"NoteDiscovery\" class=\"icon-rail-logo\" @click=\"goHome()\" :title=\"t('sidebar.go_to_homepage')\" title=\"Go to homepage\">",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[title=\"Biologia - kolokwium\"]",
+      "<span class=\"truncate\" style=\"display: block; padding-right: 30px;\" title=\"Biologia - kolokwium\">Biologia - kolokwium</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".border-none",
+      "<input :value=\"currentNote ? curren...\" @input=\"if (currentNote) cur...\" @blur=\"if (currentNote) ren...\" :readonly=\"!currentNote\" class=\"text-xl font-semibol...\" :style=\"'background-color: v...\" style",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".md\\:inline",
+      "<span x-show=\"!isSaving &amp;&amp; !lastSaved &amp;&amp; lastEditedText\" class=\"text-xs hidden md:inline\" style=\"color:var(--text-tertiary)\" x-text=\"t('editor.edited', {time: lastEditedText})\">Edited ",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "#note-editor",
+      "<textarea id=\"note-editor\" x-model=\"noteContent\" @input=\"autoSave(); updateSy...\" @scroll=\"syncOverlayScroll()\" @keydown.enter=\"handleEditorEnterKey...\" @keydown.tab=\"handleTabKey($event)\" @dblclick=\"",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".opacity-60",
+      "<span class=\"text-xs opacity-60\">⚙️</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(3)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(4)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".ml-auto",
+      "<span class=\"ml-auto text-xs opacity-40\">▼</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".markdown-preview",
+      "<div class=\"p-6 markdown-preview pt-2 readable-width\" :class=\"{ 'pt-2': getHasMetadata() && currentNote, 'readable-width': readableLineLength }\" x-html=\"renderedMarkdown\" @click=\"handlePreviewClick($e",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > .font-medium",
+      "<span class=\"font-medium\">📊</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(2)",
+      "<span x-text=\"noteStats ? noteStats.words.toLocaleString() + ' words' : ''\">98 words</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(3)",
+      "<span>·</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(4)",
+      "<span x-text=\"noteStats ? '~' + noteStats.reading_time_minutes + 'm read' : ''\">~1m read</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(7)",
+      "<span>· <span x-text=\"noteStats.tasks.completed + '/' + noteStats.tasks.total + ' tasks'\">1/3 tasks</span></span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "div[x-show=\"!statsExpanded\"] > .text-xs",
+      "<span class=\"text-xs\" style=\"color:var(--text-tertiary)\">▼ Click for details</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-text=\"t('share.modal_title')\"]",
+      "<span x-text=\"t('share.modal_title')\">Share Note</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".max-w-md.shadow-xl.mx-4 > div:nth-child(3) > .mb-3:nth-child(1)",
+      "<p class=\"mb-3 text-sm\" style=\"color:var(--text-secondary)\" x-text=\"t('share.not_shared_description')\">This note is not currently shared. Create a link to share it with anyone.</p>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "div[x-show=\"showShareModal\"] > .max-w-md.shadow-xl.mx-4 > div:nth-child(3) > label",
+      "<label class=\"flex items-center gap-2 mb-3 text-sm cursor-pointer\" style=\"color:var(--text-secondary)\"><input type=\"checkbox\" x-model=\"shareUseRandomLink\" @change=\"onShareRandomLinkToggle()\"> <span x-",
+      "Some page content is not contained by landmarks"
+     ]
+    ]
+   }
+  ]
+ },
+ "4 dialog link": {
+  "ver": "4.14.1",
+  "passes": 39,
+  "inc": [
+   [
+    "color-contrast",
+    "serious",
+    3
+   ]
+  ],
+  "v": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "tags": [
+     "wcag2aa",
+     "wcag143"
+    ],
+    "n": 12,
+    "nodes": [
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".focus\\:outline-none.gap-1.text-white",
+      "<button @click=\"dropdownTargetFolder...\" class=\"px-2 py-1 text-xs fo...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\">",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-text=\"getSortIcon()\"]",
+      "<span x-text=\"getSortIcon()\">A↓</span>",
+      "Element has insufficient color contrast of 2.33 (foreground color: #4f5a80, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Element has insufficient color contrast of 2.64 (foreground color: #55628c, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".md\\:inline",
+      "<span x-show=\"!isSaving &amp;&amp; !lastSaved &amp;&amp; lastEditedText\" class=\"text-xs hidden md:inline\" style=\"color:var(--text-tertiary)\" x-text=\"t('editor.edited', {time: lastEditedText})\">Edited ",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".mobile-hide-split",
+      "<button @click=\"viewMode = 'split'\" class=\"mobile-hide-split px...\" :style=\"viewMode === 'split'...\" @mouseenter=\"if (viewMode !== 'sp...\" @mouseleave=\"if (viewMode !== 'sp...\" x-text=\"t('editor.mode_",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(3)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Element has insufficient color contrast of 3.77 (foreground color: #bd93f9, background color: #494561, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(4)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Element has insufficient color contrast of 3.77 (foreground color: #bd93f9, background color: #494561, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "div[x-show=\"!statsExpanded\"] > .text-xs",
+      "<span class=\"text-xs\" style=\"color:var(--text-tertiary)\">▼ Click for details</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      "button[\\@click=\"copyShareLink()\"] > span",
+      "<span x-text=\"shareLinkCopied ? t('common.copied') : t('share.copy')\">Copy</span>",
+      "Element has insufficient color contrast of 2.41 (foreground color: #ffffff, background color: #bd93f9, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ],
+     [
+      ".break-all.mb-1 > span:nth-child(1)",
+      "<span x-text=\"shareSlugPreviewUrl() || '\\u00A0'\">http://localhost:8001/share/25-9w8oYj2upZEWQ</span>",
+      "Element has insufficient color contrast of 3.35 (foreground color: #6272a4, background color: #21222c, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+     ]
+    ]
+   },
+   {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "tags": [
+     "wcag21a",
+     "wcag253"
+    ],
+    "n": 2,
+    "nodes": [
+     [
+      "button[\\@click=\"openSidebarPanel('outline')\"]",
+      "<button class=\"icon-rail-btn relative\" :class=\"{'active': activePanel === 'outline'}\" @click=\"openSidebarPanel('outline')\" :title=\"t('outline.title')\" :aria-label=\"t('outline.title')\" title=\"Outline\" ",
+      "Text inside the element is not included in the accessible name"
+     ],
+     [
+      "button[\\@click=\"openSidebarPanel('shared')\"]",
+      "<button class=\"icon-rail-btn relative\" :class=\"{'active': activePanel === 'shared'}\" @click=\"openSidebarPanel('shared')\" :title=\"t('share.panel_title')\" :aria-label=\"t('share.panel_title')\" title=\"Sha",
+      "Text inside the element is not included in the accessible name"
+     ]
+    ]
+   },
+   {
+    "id": "label",
+    "impact": "critical",
+    "help": "Form elements must have labels",
+    "tags": [
+     "wcag2a",
+     "wcag412"
+    ],
+    "n": 4,
+    "nodes": [
+     [
+      ".border-none",
+      "<input :value=\"currentNote ? curren...\" @input=\"if (currentNote) cur...\" @blur=\"if (currentNote) ren...\" :readonly=\"!currentNote\" class=\"text-xl font-semibol...\" :style=\"'background-color: v...\" style",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"0\"]",
+      "<input type=\"checkbox\" checked=\"\" data-task-index=\"0\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"1\"]",
+      "<input type=\"checkbox\" data-task-index=\"1\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "input[data-task-index=\"2\"]",
+      "<input type=\"checkbox\" data-task-index=\"2\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 23,
+    "nodes": [
+     [
+      ".icon-rail-logo",
+      "<img src=\"/static/logo.svg\" alt=\"NoteDiscovery\" class=\"icon-rail-logo\" @click=\"goHome()\" :title=\"t('sidebar.go_to_homepage')\" title=\"Go to homepage\">",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "<span class=\"text-xs font-semibold uppercase tracking-wide\" style=\"color:var(--text-tertiary)\" x-text=\"t('sidebar.files')\">Files</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "<span x-text=\"t('sidebar.folders_and_notes')\">Folders &amp; Notes</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-show=\"!draggedItem\"]",
+      "<span x-show=\"!draggedItem\" x-text=\"t('sidebar.drag_hint')\">💡 Drag=Move</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[title=\"Biologia - kolokwium\"]",
+      "<span class=\"truncate\" style=\"display: block; padding-right: 30px;\" title=\"Biologia - kolokwium\">",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".border-none",
+      "<input :value=\"currentNote ? curren...\" @input=\"if (currentNote) cur...\" @blur=\"if (currentNote) ren...\" :readonly=\"!currentNote\" class=\"text-xl font-semibol...\" :style=\"'background-color: v...\" style",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".md\\:inline",
+      "<span x-show=\"!isSaving &amp;&amp; !lastSaved &amp;&amp; lastEditedText\" class=\"text-xs hidden md:inline\" style=\"color:var(--text-tertiary)\" x-text=\"t('editor.edited', {time: lastEditedText})\">Edited ",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "#note-editor",
+      "<textarea id=\"note-editor\" x-model=\"noteContent\" @input=\"autoSave(); updateSy...\" @scroll=\"syncOverlayScroll()\" @keydown.enter=\"handleEditorEnterKey...\" @keydown.tab=\"handleTabKey($event)\" @dblclick=\"",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".opacity-60",
+      "<span class=\"text-xs opacity-60\">⚙️</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(3)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".metadata-tag[\\@click\\.stop=\"toggleTag(tag.toLowerCase())\"][x-text=\"'#' + tag\"]:nth-child(4)",
+      "<span @click.stop=\"toggleTag(tag.toLowe...\" class=\"metadata-tag px-2 py...\" style=\"background-color:var...\" onmouseover=\"this.style.backgroun...\" onmouseout=\"this.style.backgroun...\" x-text=\"'#' + tag",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".ml-auto",
+      "<span class=\"ml-auto text-xs opacity-40\">▼</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".markdown-preview",
+      "<div class=\"p-6 markdown-preview pt-2 readable-width\" :class=\"{ 'pt-2': getHasMetadata() && currentNote, 'readable-width': readableLineLength }\" x-html=\"renderedMarkdown\" @click=\"handlePreviewClick($e",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > .font-medium",
+      "<span class=\"font-medium\">📊</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(2)",
+      "<span x-text=\"noteStats ? noteStats.words.toLocaleString() + ' words' : ''\">98 words</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(3)",
+      "<span>·</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(4)",
+      "<span x-text=\"noteStats ? '~' + noteStats.reading_time_minutes + 'm read' : ''\">~1m read</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".space-x-4 > span:nth-child(7)",
+      "<span>· <span x-text=\"noteStats.tasks.completed + '/' + noteStats.tasks.total + ' tasks'\">1/3 tasks</span></span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "div[x-show=\"!statsExpanded\"] > .text-xs",
+      "<span class=\"text-xs\" style=\"color:var(--text-tertiary)\">▼ Click for details</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "span[x-text=\"t('share.modal_title')\"]",
+      "<span x-text=\"t('share.modal_title')\">Share Note</span>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "p[x-text=\"t('share.shared_description')\"]",
+      "<p class=\"mb-2 text-sm\" style=\"color:var(--text-secondary)\" x-text=\"t('share.shared_description')\">Anyone with this link can view this note:</p>",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      "input[\\@keydown\\.enter\\.prevent=\"updateShareLinkSlug()\"]",
+      "<input x-model=\"shareSlug\" @input=\"onShareSlugInput($ev...\" @keydown.enter.preve...=\"updateShareLinkSlug(...\" :aria-label=\"t('share.link_name')\" spellcheck=\"false\" autocapitalize=\"off\" class=\"flex-1 p",
+      "Some page content is not contained by landmarks"
+     ],
+     [
+      ".break-all.mb-1 > span:nth-child(1)",
+      "<span x-text=\"shareSlugPreviewUrl() || '\\u00A0'\">http://localhost:8001/share/25-9w8oYj2upZEWQ</span>",
+      "Some page content is not contained by landmarks"
+     ]
+    ]
+   }
+  ]
+ },
+ "5 shared page": {
+  "ver": "4.14.1",
+  "passes": 20,
+  "inc": [],
+  "v": [
+   {
+    "id": "label",
+    "impact": "critical",
+    "help": "Form elements must have labels",
+    "tags": [
+     "wcag2a",
+     "wcag412"
+    ],
+    "n": 3,
+    "nodes": [
+     [
+      "li:nth-child(1) > input",
+      "<input type=\"checkbox\" disabled=\"\" checked=\"\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "li:nth-child(2) > input",
+      "<input type=\"checkbox\" disabled=\"\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ],
+     [
+      "li:nth-child(3) > input",
+      "<input type=\"checkbox\" disabled=\"\">",
+      "Element does not have an implicit (wrapped) <label>"
+     ]
+    ]
+   },
+   {
+    "id": "landmark-one-main",
+    "impact": "moderate",
+    "help": "Document should have one main landmark",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "html",
+      "<html lang=\"en\">",
+      "Document does not have a main landmark"
+     ]
+    ]
+   },
+   {
+    "id": "region",
+    "impact": "moderate",
+    "help": "All page content should be contained by landmarks",
+    "tags": [
+     "best-practice"
+    ],
+    "n": 1,
+    "nodes": [
+     [
+      "#content",
+      "<div class=\"markdown-preview\" id=\"content\">",
+      "Some page content is not contained by landmarks"
+     ]
+    ]
+   }
+  ]
+ }
+}
