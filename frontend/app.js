@@ -2609,6 +2609,13 @@ function noteApp() {
         handleItemClick(el) {
             this.openItem(el.dataset.path, el.dataset.type);
         },
+        // Keyboard equivalent of clicking a note row
+        handleItemKeydown(el, event) {
+            if (event.key !== 'Enter' && event.key !== ' ') return;
+            event.preventDefault();
+            event.stopPropagation();
+            this.handleItemClick(el.closest('.note-item'));
+        },
         handleItemHover(el, isEnter) {
             const path = el.dataset.path;
             if (path !== this.currentNote && path !== this.currentMedia) {
@@ -2763,7 +2770,7 @@ function noteApp() {
                     onmouseover="window.$root.handleItemHover(this, true)"
                     onmouseout="window.$root.handleItemHover(this, false)"
                 >
-                    <span class="truncate" style="display: block; padding-right: 30px;" title="${esc(note.name)}">${shareIcon}${icon}${icon ? ' ' : ''}${esc(note.name)}</span>
+                    <span class="note-open truncate" role="button" tabindex="0" onkeydown="window.$root.handleItemKeydown(this, event)" style="display: block; padding-right: 30px;" title="${esc(note.name)}">${shareIcon}${icon}${icon ? ' ' : ''}${esc(note.name)}</span>
                     <button 
                         data-path="${esc(note.path)}"
                         data-name="${esc(note.name)}"

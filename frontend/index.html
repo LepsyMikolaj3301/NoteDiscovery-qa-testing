@@ -485,8 +485,17 @@
         }
         
         /* Note delete button on hover */
-        .note-item:hover .note-delete-btn {
+        .note-item:hover .note-delete-btn,
+        .note-delete-btn:focus-visible,
+        .card-delete-btn:focus-visible {
             opacity: 1 !important;
+        }
+        
+        /* Note name is the keyboard target; inset outline so it is never clipped */
+        .note-open:focus-visible {
+            outline: 2px solid var(--accent-primary);
+            outline-offset: -2px;
+            border-radius: 4px;
         }
         
         /* Folder hierarchy lines (Obsidian-style) */
@@ -2296,6 +2305,25 @@
                                             onmouseover="this.style.borderColor='var(--accent-primary)'; this.style.transform='translateY(-2px)'; this.querySelector('.card-delete-btn').style.opacity='1';"
                                             onmouseout="this.style.borderColor='var(--border-primary)'; this.style.transform='translateY(0)'; this.querySelector('.card-delete-btn').style.opacity='0';"
                                         >
+                                            <!-- Note Title -->
+                                            <h3 class="font-semibold text-sm sm:text-base mb-1 sm:mb-2" style="color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">
+                                                <span
+                                                    class="note-open truncate"
+                                                    style="display: block;"
+                                                    role="button"
+                                                    tabindex="0"
+                                                    @keydown.enter.prevent.stop="openItem(note.path, note.type)"
+                                                    @keydown.space.prevent.stop="openItem(note.path, note.type)"
+                                                    x-text="note.name"
+                                                ></span>
+                                            </h3>
+                                            
+                                            <!-- Metadata -->
+                                            <div class="flex items-center justify-between text-xs mt-auto pt-1 sm:pt-2" style="color: var(--text-tertiary);">
+                                                <span x-text="formatDate(note.modified)"></span>
+                                                <span class="hidden sm:inline" x-text="formatSize(note.size)"></span>
+                                            </div>
+                                            
                                             <!-- Delete Button -->
                                             <button 
                                                 @click.stop="note.type !== 'note' ? deleteMedia(note.path) : deleteNote(note.path, note.name)"
@@ -2309,15 +2337,6 @@
                                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
                                                 </svg>
                                             </button>
-                                            
-                                            <!-- Note Title -->
-                                            <h3 class="font-semibold text-sm sm:text-base mb-1 sm:mb-2" style="color: var(--text-primary); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;" x-text="note.name"></h3>
-                                            
-                                            <!-- Metadata -->
-                                            <div class="flex items-center justify-between text-xs mt-auto pt-1 sm:pt-2" style="color: var(--text-tertiary);">
-                                                <span x-text="formatDate(note.modified)"></span>
-                                                <span class="hidden sm:inline" x-text="formatSize(note.size)"></span>
-                                            </div>
                                         </div>
                                     </template>
                                 </div>
@@ -2360,7 +2379,14 @@
                                                 </svg>
                                                 <span x-show="note.type !== 'note'" x-text="getMediaIcon(note.type)"></span>
                                             </span>
-                                            <span class="font-medium text-sm truncate flex-1 min-w-0" x-text="note.name"></span>
+                                            <span
+                                                class="note-open font-medium text-sm truncate flex-1 min-w-0"
+                                                role="button"
+                                                tabindex="0"
+                                                @keydown.enter.prevent.stop="openItem(note.path, note.type)"
+                                                @keydown.space.prevent.stop="openItem(note.path, note.type)"
+                                                x-text="note.name"
+                                            ></span>
                                             <span class="text-xs flex-shrink-0" style="color: var(--text-tertiary);" x-text="formatDate(note.modified)"></span>
                                             <span class="text-xs flex-shrink-0 hidden sm:inline" style="color: var(--text-tertiary);" x-text="formatSize(note.size)"></span>
                                             <button
