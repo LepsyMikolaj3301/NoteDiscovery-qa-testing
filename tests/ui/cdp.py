@@ -150,6 +150,14 @@ class Browser:
         self.cmd("Input.dispatchKeyEvent", type="keyUp", **down)
         time.sleep(0.05)
 
+    def click(self, expression):
+        """Real mouse click in the middle of the element the JS expression returns."""
+        box = self.js(f"(() => {{ const r = ({expression}).getBoundingClientRect();"
+                      " return [r.left + r.width / 2, r.top + r.height / 2]; })()")
+        for kind in ("mouseMoved", "mousePressed", "mouseReleased"):
+            self.cmd("Input.dispatchMouseEvent", type=kind, x=box[0], y=box[1],
+                     button="none" if kind == "mouseMoved" else "left", clickCount=1)
+
     def close(self):
         try:
             self._sock.close()
