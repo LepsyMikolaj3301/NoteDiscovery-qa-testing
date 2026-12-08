@@ -1,0 +1,216 @@
+{
+ "przed": {
+  "cards": {
+   "version": "4.14.1",
+   "passes": 31,
+   "incomplete": [],
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      ".focus\\:outline-none.gap-1.text-white",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-text=\"getSortIcon()\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "span[x-text=\"t('sidebar.new_button')\"]",
+      "span[x-text=\"formatDate(note.modified)\"]",
+      ".sm\\:inline"
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "nodes": [
+      "h3"
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "nodes": [
+      "html"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".icon-rail-logo",
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-show=\"!draggedItem\"]",
+      ".truncate",
+      "h1",
+      "p[x-text=\"t('app.tagline')\"]",
+      ".hover\\:underline",
+      ".pl-9",
+      ".flex-wrap.gap-4.text-sm > .font-semibold",
+      "h3",
+      ".mt-auto"
+     ]
+    }
+   ]
+  },
+  "list": {
+   "version": "4.14.1",
+   "passes": 31,
+   "incomplete": [],
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      ".focus\\:outline-none.gap-1.text-white",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-text=\"getSortIcon()\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "span[x-text=\"t('sidebar.new_button')\"]",
+      "span[x-text=\"formatDate(note.modified)\"]",
+      ".sm\\:inline"
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "nodes": [
+      "html"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".icon-rail-logo",
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "span[title=\"Biologia - kolokwium\"]",
+      "h1",
+      "p[x-text=\"t('app.tagline')\"]",
+      ".hover\\:underline",
+      ".pl-9",
+      ".flex-wrap.gap-4.text-sm > .font-semibold",
+      ".min-w-0",
+      "span[x-text=\"formatDate(note.modified)\"]",
+      ".sm\\:inline"
+     ]
+    }
+   ]
+  }
+ },
+ "po": {
+  "cards": {
+   "version": "4.14.1",
+   "passes": 33,
+   "incomplete": [],
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      ".focus\\:outline-none.gap-1.text-white",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-text=\"getSortIcon()\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "span[x-text=\"t('sidebar.new_button')\"]",
+      "span[x-text=\"formatDate(note.modified)\"]",
+      ".sm\\:inline"
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "nodes": [
+      "h3"
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "nodes": [
+      "html"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".icon-rail-logo",
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "h1",
+      "p[x-text=\"t('app.tagline')\"]",
+      ".hover\\:underline",
+      ".pl-9",
+      ".flex-wrap.gap-4.text-sm > .font-semibold",
+      ".mt-auto"
+     ]
+    }
+   ]
+  },
+  "list": {
+   "version": "4.14.1",
+   "passes": 33,
+   "incomplete": [],
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "nodes": [
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      ".focus\\:outline-none.gap-1.text-white",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-text=\"getSortIcon()\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "span[x-text=\"t('sidebar.new_button')\"]",
+      "span[x-text=\"formatDate(note.modified)\"]",
+      ".sm\\:inline"
+     ]
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "help": "Document should have one main landmark",
+     "nodes": [
+      "html"
+     ]
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "help": "All page content should be contained by landmarks",
+     "nodes": [
+      ".icon-rail-logo",
+      ".uppercase.tracking-wide[x-text=\"t('sidebar.files')\"]",
+      "span[x-text=\"t('sidebar.folders_and_notes')\"]",
+      "span[x-show=\"!draggedItem\"]",
+      "h1",
+      "p[x-text=\"t('app.tagline')\"]",
+      ".hover\\:underline",
+      ".pl-9",
+      ".flex-wrap.gap-4.text-sm > .font-semibold",
+      "span[x-text=\"formatDate(note.modified)\"]",
+      ".sm\\:inline"
+     ]
+    }
+   ]
+  }
+ }
+}
